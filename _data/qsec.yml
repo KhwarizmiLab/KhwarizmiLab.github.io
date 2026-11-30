@@ -1,0 +1,35 @@
+title: QSec
+description: Quantum Security and Privacy Workshop, co-located with NDSS Symposium 2027.
+venue: Seoul, Republic of Korea
+submission_url: null
+dates:
+  submission: January 8, 2027
+  notification: January 30, 2027
+  camera_ready: February 8, 2027
+  workshop: March 22, 2027
+navigation:
+  - title: Schedule
+    url: /schedule/
+  - title: Registration
+    url: https://www.ndss-symposium.org/ndss2027/attend/registration-information/
+  - title: Call for Papers
+    url: /call-for-papers/
+  - title: Accepted Papers
+    url: /accepted-papers/
+  - title: Program Committee
+    url: /program-committee/
+organizers:
+  - role: Workshop Chairs
+    members:
+      - name: Muhammad Taqi Raza
+        affiliation: University of Massachusetts Amherst, USA
+      - name: Jakub Szefer
+        affiliation: Northwestern University, USA
+  - role: Publicity Chair
+    members:
+      - name: Saidur Rahman
+        affiliation: University of Texas at El Paso, USA
+  - role: Web Chair
+    members:
+      - name: Abdullah Soomro
+        affiliation: University of Massachusetts Amherst, USA

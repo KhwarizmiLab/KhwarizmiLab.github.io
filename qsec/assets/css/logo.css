@@ -1,0 +1,12 @@
+/* Official NDSS artwork for each of the original theme's color modes. */
+.qsec-logo-dark {
+  display: none;
+}
+
+html[data-theme="dark"] .qsec-logo-light {
+  display: none;
+}
+
+html[data-theme="dark"] .qsec-logo-dark {
+  display: inline;
+}

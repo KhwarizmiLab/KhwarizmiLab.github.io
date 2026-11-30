@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title | escape }} - {{ site.data.qsec.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.data.qsec.description | escape }}">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="{{ site.data.qsec.title }}">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ page.description | default: site.data.qsec.description | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+      document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+    </script>
+    <link rel="stylesheet" href="{{ '/qsec/assets/css/main.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/qsec/assets/css/logo.css' | relative_url }}">
+    <meta http-equiv="cleartype" content="on">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ '/qsec/images/apple-touch-icon-180x180.png' | relative_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/qsec/images/favicon.svg' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/qsec/images/favicon-32x32.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ '/qsec/images/favicon-192x192.png' | relative_url }}">
+    <link rel="manifest" href="{{ '/qsec/images/manifest.json' | relative_url }}">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="{{ '/qsec/assets/css/academicons.css' | relative_url }}">
+  </head>
+  <body>
+    {% include qsec/masthead.html %}
+
+    <div id="main" role="main">
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        <meta itemprop="headline" content="{{ page.title | escape }}">
+        <div class="page__inner-wrap">
+          <header>
+            <h1 class="page__title" itemprop="headline">{{ page.title }}</h1>
+          </header>
+          <section class="page__content" itemprop="text">
+            {{ content }}
+          </section>
+          <footer class="page__meta"></footer>
+        </div>
+      </article>
+    </div>
+
+    <div class="page__footer">
+      <footer>
+        <a href="https://www.ndss-symposium.org/ndss2027/">NDSS Symposium 2027</a>
+        {% include qsec/footer.html %}
+      </footer>
+    </div>
+    <script src="{{ '/qsec/assets/js/main.min.js' | relative_url }}"></script>
+  </body>
+</html>
