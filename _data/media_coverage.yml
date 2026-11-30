@@ -1,5 +1,85 @@
 ---
 - section: ACH Bank Payments
+  publisher: TheStreet
+  title: 'Money From Nowhere: The Bank Hack That Pays Without Paying'
+  link: https://www.thestreet.com/retirement/money-from-nowhere-the-bank-hack-that-pays-without-paying
+  date: '2026-11-24'
+- section: ACH Bank Payments
+  publisher: AOL
+  title: 'Money From Nowhere: The Bank Hack That Pays Without Paying'
+  link: https://www.aol.com/articles/money-nowhere-bank-hack-pays-130000000.html
+  date: '2026-11-24'
+- section: ACH Bank Payments
+  publisher: TechOra
+  title: Обнаружена атака нулевого дня «кредит без дебета» в банковских переводах
+  link: https://techora.ru/news/obnaruzhena-ataka-nulevogo-dnya-kredit-bez-2026-11-24
+  date: '2026-11-24'
+- section: ACH Bank Payments
+  publisher: Yahoo Finance
+  title: 'Money From Nowhere: The Bank Hack That Pays Without Paying'
+  link: https://finance.yahoo.com/video/money-nowhere-bank-hack-pays-194754410.html
+  date: '2026-11-23'
+- section: ACH Bank Payments
+  publisher: LaMiaFinanza
+  title: 'Nuovo attatto hacker alle banche: accrediti senza trasferire denaro. Come funziona e come proteggere il conto'
+  link: https://www.lamiafinanza.it/2026/11/nuovo-attatto-hacker-alle-banche-accrediti-senza-trasferire-denaro-come-funziona-e-come-proteggere-il-conto/
+  date: '2026-11-23'
+- section: ACH Bank Payments
+  publisher: Techzilla
+  title: 'Credito senza debito: l’attacco che sfrutta i bonifici ACH'
+  link: https://www.techzilla.it/credito-senza-debito-attacco-bonifici-ach
+  date: '2026-11-22'
+- section: ACH Bank Payments
+  publisher: The Epoch Times Italia
+  title: Attacchi hacker alle banche, attenzione alla truffa del "Credito senza debito"
+  link: https://www.epochtimes.it/attacchi-hacker-alle-banche-attenzione-alla-truffa-del-credito-senza-debito-262672.html
+  date: '2026-11-22'
+- section: ACH Bank Payments
+  publisher: Sky TG24
+  title: Cybersecurity, scoperto nuovo tipo di attacco hacker contro le banche
+  link: https://tg24.sky.it/tecnologia/2026/11/21/nuovo-attacco-hacker-banche
+  date: '2026-11-21'
+- section: ACH Bank Payments
+  publisher: Payments Dive
+  title: Researchers spot ACH loopholes
+  link: https://www.paymentsdive.com/news/researchers-spot-ach-loopholes/875186/
+  date: '2026-11-19'
+- section: ACH Bank Payments
+  publisher: Yahoo Finance
+  title: Researchers spot ACH loopholes
+  link: https://finance.yahoo.com/technology/articles/researchers-spot-ach-loopholes-152500145.html
+  date: '2026-11-19'
+- section: ACH Bank Payments
+  publisher: MannyPay
+  title: 'Researchers Flag ACH Loopholes: Protect Your Business From Bad Credits'
+  link: https://www.mannypay.io/beyond-the-swipe/industry-news/researchers-flag-ach-loopholes-protect-your-business-from-bad-credits/
+  date: '2026-11-19'
+- section: ACH Bank Payments
+  publisher: MassLive
+  title: UMass researchers expose bank loophole amid widespread hacking issues
+  link: https://www.masslive.com/umass/2026/11/umass-researchers-expose-bank-loophole-amid-widespread-hacking-issues.html
+  date: '2026-11-17'
+- section: ACH Bank Payments
+  publisher: WWLP 22News
+  title: UMass Amherst researchers discover new banking cyberthreat
+  link: https://www.wwlp.com/news/fraud-awareness/umass-amherst-researchers-discover-new-class-of-banking-cyberthreat/
+  date: '2026-11-17'
+- section: ACH Bank Payments
+  publisher: XenoSpectrum
+  title: UMass Amherst Researchers Find Three ACH Flaws That Let Funds Be Used Before the Source Debit Clears
+  link: https://xenospectrum.com/en/ach-credit-without-debit-study/
+  date: '2026-11-17'
+- section: ACH Bank Payments
+  publisher: Knowridge
+  title: Researchers uncover banking loophole that could let attackers move phantom money
+  link: https://knowridge.com/2026/11/researchers-uncover-banking-loophole-that-could-let-attackers-move-phantom-money/
+  date: '2026-11-17'
+- section: ACH Bank Payments
+  publisher: Wisevoter
+  title: Researchers Expose Bank Transfer Loophole Enabling Theft
+  link: https://wisevoter.com/world/us/2026/11/17/umass-researchers-expose-ach-bank-transfer-loophole
+  date: '2026-11-17'
+- section: ACH Bank Payments
   publisher: UMass News
   title: UMass Amherst Researchers Discover New Ways Hackers Target Bank Accounts
   link: https://www.umass.edu/news/article/umass-amherst-researchers-discover-new-ways-hackers-target-bank-accounts
@@ -10,10 +90,25 @@
   link: https://techxplore.com/news/2026-11-credit-debit-hackers-bank-accounts.html
   date: '2026-11-16'
 - section: ACH Bank Payments
-  publisher: Payments Dive
-  title: Researchers spot ACH loopholes
-  link: https://www.paymentsdive.com/news/researchers-spot-ach-loopholes/875186/
-  date: '2026-11-19'
+  publisher: EurekAlert!
+  title: New way for hackers to target bank accounts discovered by UMass Amherst researchers
+  link: https://www.eurekalert.org/news-releases/1152058
+  date: '2026-11-16'
+- section: ACH Bank Payments
+  publisher: Scienmag
+  title: UMass Amherst Researchers Identify New Credit-Without-Debit Banking Cyberthreat
+  link: https://scienmag.com/umass-amherst-researchers-identify-new-credit-without-debit-banking-cyberthreat/
+  date: '2026-11-16'
+- section: ACH Bank Payments
+  publisher: NewsBreak
+  title: 'Credit without debit: A new way for hackers to target bank accounts'
+  link: https://www.newsbreak.com/science-x-336891127/5011024960252-credit-without-debit-a-new-way-for-hackers-to-target-bank-accounts
+  date: '2026-11-16'
+- section: ACH Bank Payments
+  publisher: UMass Riccio College of Engineering
+  title: UMass Amherst Researchers Discover New Ways Hackers Target Bank Accounts
+  link: https://www.umass.edu/engineering/news/raza-new-ways-hackers-target-bank-accounts
+  date: '2026-11-16'
 - section: Zombie Credit Cards
   publisher: Digital Today
   title: Expired credit cards can still be used for contactless payments, 'zombie
