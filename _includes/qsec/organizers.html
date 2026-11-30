@@ -1,0 +1,35 @@
+{% for group in site.data.qsec.organizers %}
+{% if include.list %}
+<h2>{{ group.role }}</h2>
+<ul>
+  {% for member in group.members %}
+  <li>{{ member.name }}, <em>{{ member.affiliation }}</em></li>
+  {% endfor %}
+</ul>
+{% else %}
+<h3>{{ group.role }}</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Affiliation</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for member in group.members %}
+    <tr>
+      <td>{{ member.name }}</td>
+      <td>{{ member.affiliation }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endfor %}
+
+{% if include.list %}
+<h2>Proposed Program Committee</h2>
+{% else %}
+<h3>Proposed Program Committee</h3>
+{% endif %}
+<p>TBD</p>

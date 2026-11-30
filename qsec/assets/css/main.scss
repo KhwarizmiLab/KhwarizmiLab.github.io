@@ -1,0 +1,48 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "qsec/vendor/breakpoint/breakpoint",
+
+    "qsec/themes",
+    "qsec/theme/default",
+    "qsec/theme/dark",
+
+    "qsec/include/mixins",
+    "qsec/vendor/susy/susy",
+
+    "qsec/layout/reset",
+    "qsec/layout/base",
+
+    "qsec/include/utilities",
+    "qsec/layout/tables",
+    "qsec/layout/buttons",
+    "qsec/layout/notices",
+    "qsec/layout/masthead",
+    "qsec/layout/navigation",
+    "qsec/layout/footer",
+    "qsec/syntax",
+
+    "qsec/layout/forms",
+
+    "qsec/layout/page",
+    "qsec/layout/archive",
+    "qsec/layout/sidebar",
+    "qsec/layout/schedule",
+
+    "qsec/vendor/font-awesome/fontawesome",
+    "qsec/vendor/font-awesome/solid",
+    "qsec/vendor/font-awesome/brands",
+    "qsec/vendor/magnific-popup/magnific-popup"
+;
+
+.page {
+  width: 100% !important;
+}
