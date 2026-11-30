@@ -18,6 +18,14 @@ include:
   - _pages
 
 exclude:
+  # Custom exclusions replace Jekyll's defaults, so retain its build-tool paths.
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
   - qsec/README.md
   - qsec/LICENSE
 
