@@ -62,7 +62,13 @@
     padding: 0 1em 0.25em;
   }
 
-  .media-list li {
+  .media-articles {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .media-articles > li {
     display: grid;
     grid-template-columns: 64px minmax(0, 1fr);
     column-gap: 1em;
@@ -108,10 +114,11 @@
   }
 
   .media-date {
-    grid-column: 1 / -1;
     margin: 0 0 0.25em;
     color: #666;
     font-size: 0.875em;
+    font-weight: 400;
+    line-height: inherit;
   }
 
   @media (max-width: 575px) {
@@ -119,7 +126,7 @@
       column-gap: 16px;
     }
 
-    .media-list li {
+    .media-articles > li {
       grid-template-columns: 48px minmax(0, 1fr);
     }
   }
