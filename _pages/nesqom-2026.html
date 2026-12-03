@@ -20,7 +20,10 @@ permalink: /nesqom-2026/
         <span>{{ symposium.event.date }}</span>
         <span>{{ symposium.event.location }}</span>
       </div>
-      <a class="nesqom-program-link" href="{{ '/symposium/' | relative_url }}">Explore the workshop program <span aria-hidden="true">→</span></a>
+      <div class="nesqom-actions" aria-label="Workshop resources">
+        <a class="nesqom-program-link" href="{{ '/symposium/' | relative_url }}">Explore the workshop program <span aria-hidden="true">→</span></a>
+        <a class="nesqom-program-link" href="{{ '/docs/NeTS_Quantum_Workshop.pdf' | relative_url }}">Workshop Report <span aria-hidden="true">→</span></a>
+      </div>
     </div>
     <figure class="nesqom-hero-photo">
       <img src="{{ '/images/nesqom-2026/fav.jpg' | relative_url }}" alt="Two speakers stand beside the UMass Amherst podium at the NeSQom workshop." fetchpriority="high">
