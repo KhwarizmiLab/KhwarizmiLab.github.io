@@ -3,9 +3,9 @@ description: Quantum Security and Privacy Workshop, co-located with NDSS Symposi
 venue: Seoul, Republic of Korea
 submission_url: null
 dates:
-  submission: January 8, 2027
-  notification: January 30, 2027
-  camera_ready: February 8, 2027
+  submission: January 12, 2027
+  notification: February 2, 2027
+  camera_ready: February 9, 2027
   workshop: March 22, 2027
 navigation:
   - title: Schedule
@@ -29,7 +29,13 @@ organizers:
     members:
       - name: Saidur Rahman
         affiliation: University of Texas at El Paso, USA
+      - name: Siddarth Shinde
+        affiliation: Northwestern University
+      - name: Konstantinos Nikolaos
+        affiliation: Northwestern University
+      - name: Ali Hamza Malik
+        affiliation: UMass Amherst
   - role: Web Chair
     members:
-      - name: Abdullah Soomro
-        affiliation: University of Massachusetts Amherst, USA
+      - name: Muhammad Abdullah Soomro
+        affiliation: UMass Amherst
