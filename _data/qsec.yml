@@ -3,9 +3,9 @@ description: Quantum Security and Privacy Workshop, co-located with NDSS Symposi
 venue: Seoul, Republic of Korea
 submission_url: null
 dates:
-  submission: January 8, 2027
-  notification: January 30, 2027
-  camera_ready: February 8, 2027
+  submission: January 12, 2027
+  notification: February 2, 2027
+  camera_ready: February 9, 2027
   workshop: March 22, 2027
 navigation:
   - title: Schedule
@@ -29,7 +29,98 @@ organizers:
     members:
       - name: Saidur Rahman
         affiliation: University of Texas at El Paso, USA
+      - name: Siddarth Shinde
+        affiliation: Northwestern University
+      - name: Konstantinos Nikolaos
+        affiliation: Northwestern University
+      - name: Ali Hamza Malik
+        affiliation: UMass Amherst
   - role: Web Chair
     members:
-      - name: Abdullah Soomro
-        affiliation: University of Massachusetts Amherst, USA
+      - name: Muhammad Abdullah Soomro
+        affiliation: UMass Amherst
+  # Source: qsec27-pc.numbers, Sheet 1, qsec27-pcinfo.
+  - role: Program Committee
+    members:
+      - name: "Alireza Shabani"
+        affiliation: "Nanofiber Quantum Technologies"
+      - name: "Amit Sandhu"
+        affiliation: "CGC University"
+      - name: "Anupam Chattopadhyay"
+        affiliation: "Nanyang Technological University"
+      - name: "Dan Rubenstein"
+        affiliation: "Columbia University"
+      - name: "Dhananjay Singh"
+        affiliation: "Penn State University"
+      - name: "Elmahedi Mahalal"
+        affiliation: "Northern Illinois University"
+      - name: "Hai Zhou"
+        affiliation: "Northwestern University"
+      - name: "Hung-Wei Tseng"
+        affiliation: "University of California Riverside"
+      - name: "Jakub Szefer"
+        affiliation: "Northwestern University"
+      - name: "Jiafeng Xie"
+        affiliation: "Villanova University"
+      - name: "Jindi Wu"
+        affiliation: "DePaul University"
+      - name: "Jongyun Ra"
+        affiliation: "Northwestern University"
+      - name: "Juntao Chen"
+        affiliation: "Fordham University"
+      - name: "Kanad Basu"
+        affiliation: "Rensselaer Polytechnic Institute"
+      - name: "Lei Jiang"
+        affiliation: "Indiana University Bloomington"
+      - name: "Madhusudan Singh"
+        affiliation: "Penn State University"
+      - name: "Mingsheng Ying"
+        affiliation: "University of Technology Sydney"
+      - name: "Muhamad Felemban"
+        affiliation: "KFUPM"
+      - name: "Muhammad Usman"
+        affiliation: "Monash University"
+      - name: "Muhammad Abdullah Soomro"
+        affiliation: "University of Massachusetts, Amherst"
+      - name: "Paul Erker"
+        affiliation: "Atominstitut, TU Wien and IQOQI Vienna"
+      - name: "Prabhanjan Ananth"
+        affiliation: "University of California, Santa Barbara"
+      - name: "Pradeep Kumar"
+        affiliation: "VLSI Architetures"
+      - name: "Raja Hasnain Anwar"
+        affiliation: "University of Massachusetts Amherst"
+      - name: "Ramin Ayanzadeh"
+        affiliation: "University of Colorado Boulder"
+      - name: "Reza Azarderakhsh"
+        affiliation: "Florida Atlantic University"
+      - name: "Rouzbeh Behnia"
+        affiliation: "University of South Florida"
+      - name: "Rui Ning"
+        affiliation: "Old Dominion University"
+      - name: "Saurabh Sharma"
+        affiliation: "Cisco Systems"
+      - name: "Siddarth Shinde"
+        affiliation: "Northwestern University"
+      - name: "Swaroop Ghosh"
+        affiliation: "Pennsylvania State University"
+      - name: "Taqi Raza"
+        affiliation: "University of Massachusetts Amherst"
+      - name: "Tasnuva Farheen"
+        affiliation: "Louisiana State University"
+      - name: "Theodoros Trochatos"
+        affiliation: "Yale University"
+      - name: "Trent Jaeger"
+        affiliation: "UC Riverside"
+      - name: "Umar Farooq"
+        affiliation: "Louisiana State University"
+      - name: "Vivek Balachandran"
+        affiliation: "Singapore Institute of Technology"
+      - name: "Xiaolong Guo"
+        affiliation: "Lehigh University"
+      - name: "Yu Wang"
+        affiliation: "Temple University"
+      - name: "Yueqi Chen"
+        affiliation: "University of Colorado Boulder"
+      - name: "Yuntao Liu"
+        affiliation: "Lehigh University"
